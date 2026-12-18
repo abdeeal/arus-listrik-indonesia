@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220">
+<defs>
+<g id="mill" fill="#fff" stroke="#547fb3" stroke-width="1.2" stroke-linejoin="round">
+<path d="M-2 0 -5 132H5L2 0"/>
+<path id="blade" d="M0 0 Q-9 -14 0 -70 Q4 -69 2 0Z"/>
+<use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/><circle r="4" fill="#2365ac"/></g>
+<linearGradient id="fade"><stop stop-color="#e5f2ff"/><stop offset=".35" stop-color="#e5f2ff" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="#c0e3ff" d="M0 0H620V220H0Z"/>
+<circle cx="444" cy="105" r="64" fill="#ffdb82"/>
+<path fill="white" d="M185 75q15-20 31-14 24-37 53 2 23-3 31 12ZM471 45q13-13 24-10 20-26 38 0 16-3 24 10Z"/>
+<path fill="#93c3ec" d="M0 200 190 120 234 137 340 89 464 157 554 101 620 136V220H0"/>
+<path fill="#639ede" d="M0 208Q139 92 340 158T620 119V220H0"/>
+<path fill="#3685cc" d="M0 213Q171 185 283 160T620 192V220H0"/>
+<use href="#mill" transform="translate(264 104) scale(.6) rotate(-0)"/>
+<use href="#mill" transform="translate(531 101) scale(.72)"/>
+<use href="#mill" transform="translate(365 77)"/>
+<path fill="#18a891" d="M0 220Q181 122 370 188L620 202V220"/>
+<path fill="#105899" d="M182 220Q370 200 454 168T620 149V220"/>
+<g transform="translate(430 174) skewX(-30)" stroke="#9ed5ff" fill="#173f80"><path d="M0 0H99V41H0ZM105 0H204V41H105Z"/><path d="M0 14H99M0 28H99M105 14H204M105 28H204M25 0V41M50 0V41M75 0V41M130 0V41M155 0V41M180 0V41"/></g>
+<path fill="url(#fade)" d="M0 0H620V220H0Z"/></svg>

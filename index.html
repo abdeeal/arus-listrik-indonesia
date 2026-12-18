@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arus • Produksi listrik Indonesia</title>
+<link rel="stylesheet" href="src/style.css">
+<script defer src="src/chart.umd.js"></script><script defer src="src/data.js"></script><script defer src="src/app.js"></script></head>
+<body>
+<header><nav><strong><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="10" fill="#1559da"/><path d="M18 4 7 18h8l-1 10 11-15h-8Z" fill="white"/></svg>Arus</strong><span>Statistik kelistrikan</span><a href="https://github.com/owid/energy-data">Sumber data ↗</a></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow">INDONESIA &nbsp; / &nbsp; 2015–2024</div>
+<h1>Produksi listrik Indonesia</h1>
+<p>Telusuri produksi nasional dan kontribusi tiap sumber energi.</p>
+<div class="actions"><label>Tahun <select id="year"></select></label><a id="csv" download="produksi-listrik-indonesia.csv">↓ &nbsp; Unduh CSV</a></div>
+</section>
+<section class="stats" aria-live="polite">
+<article>Total produksi<b id="total"></b><small id="growth"></small></article>
+<article>Energi fosil<b id="fossil"></b><small id="fs"></small></article>
+<article>Energi terbarukan<b id="green"></b><small id="gs"></small></article>
+</section>
+<section class="grid">
+<article><h2>Tren produksi listrik</h2><p>Total tahunan dalam terawatt-jam (TWh)</p><div class="plot"><canvas id="trend" role="img" aria-label="Tren total produksi listrik 2015 sampai 2024"></canvas></div></article>
+<article><h2>Bauran energi <span class="date"></span></h2><p>Porsi dari total produksi listrik</p><div class="pie"><canvas id="mix" role="img" aria-label="Persentase energi fosil dan terbarukan"></canvas></div><div class="legend"><span id="lf"></span><span id="lg"></span></div></article>
+<article><h2>Produksi per sumber <span class="date"></span></h2><p>Diurutkan dari produksi terbesar (TWh)</p><div class="bar"><canvas id="bars" role="img" aria-label="Perbandingan delapan sumber energi"></canvas></div></article>
+<article class="note"><div class="eyebrow">SOROTAN &nbsp; <span class="date"></span></div><h2 id="headline"></h2><p id="detail"></p><hr><p id="change"></p></article>
+</section>
+<details><summary>Lihat tabel data dan catatan</summary><p>Terbarukan lain mencakup panas bumi dan sumber terbarukan selain air, bioenergi, surya, dan angin. Selisih kecil pada jumlah dapat muncul karena pembulatan. Data 2014 hanya dipakai sebagai pembanding tahun 2015.</p><div class="scroll"><table id="table"></table></div></details>
+<footer>Data listrik dari Ember melalui <a href="https://github.com/owid/energy-data">Our World in Data ↗</a></footer>
+</main></body></html>
