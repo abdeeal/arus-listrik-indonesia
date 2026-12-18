@@ -26,4 +26,4 @@ Buka index.html di peramban atau jalankan `python3 -m http.server 8000` dari fol
 
 ## Publikasi
 
-[Repositori GitHub](https://github.com/abdeeal/arus-listrik-indonesia). Untuk Vercel, impor repositori sebagai proyek statis dengan direktori utama proyek sebagai root dan tanpa perintah build.
+[Buka dashboard di Vercel](https://arus-listrik-indonesia.vercel.app/) · [Repositori GitHub](https://github.com/abdeeal/arus-listrik-indonesia)
